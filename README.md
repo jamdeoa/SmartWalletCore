@@ -1,4 +1,3 @@
-<!-- fallback_SmartWalletCore_20261212231359_23726 -->
 
 # SmartWalletCore
 
